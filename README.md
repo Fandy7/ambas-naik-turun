@@ -1,4 +1,4 @@
-# BYBIT Naik Turun
+# AMBAS Naik Turun
 
 Game trading demo simpel: grafiknya ngikut harga asli Bybit secara live, tahan tombol **NAIK** atau **TURUN** buat ikut arah harga, lepas buat cash out.
 
